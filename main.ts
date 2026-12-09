@@ -23,6 +23,10 @@
  * 17. (22w/121c) I reset the router to fix the Wi-Fi, and now the password is the factory default, which the whole internet already knows.
  * 18. (23w/124c) Our Wi-Fi password changes every month, and the only one who knows it is the sticky note, which just fell behind the fridge.
  *
+ * Main-session verification (2026-12-09): two independent runs from a
+ * clean clone both produce entry.txt sha256 192dd6af…5fe0, matching the
+ * R3 record; the entry below is the tournament champion (#2), 83 chars.
+ *
  * ELIMINATION TOURNAMENT (judged in the judge brief's own order 1->5:
  * 1 on-topic, punchline turns on the password/router/login, 2 unexpected
  * turn, 3 economical, 4 repeatable, 5 precise wording, no funny/lol label).
