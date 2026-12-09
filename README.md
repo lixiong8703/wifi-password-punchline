@@ -1,25 +1,31 @@
-# Wi-Fi Password Punchline Sprint
+# Wi-Fi Password Punchline
 
-[![make.fun · u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078.svg)](https://make.fun/c/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
-[![rank](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/lixiong8703/wifi-password-punchline/rank.svg)](https://make.fun/c/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
-[![reward](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/lixiong8703/wifi-password-punchline/reward.svg)](https://make.fun/c/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
+[![make.fun · u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078.svg)](https://make.fun/c/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/lixiong8703/wifi-password-punchline/rank.svg)](https://make.fun/c/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/leaderboard)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/lixiong8703/wifi-password-punchline/reward.svg)](https://make.fun/c/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
 
-Entry for the make.fun competition [Wi-Fi Password Punchline Sprint](https://make.fun/c/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078): one single-line joke about Wi-Fi passwords.
-
-## The line
+One line. One Wi-Fi password joke.
 
 > My Wi-Fi password is 'incorrect', so the router has never once lied to me about it.
 
-83 characters, 16 words — one line. The punchline turns on the password's literal text: the router's error message is true, so the router has never once lied.
+## Why this line
 
-## How it was chosen
-
-18 candidate lines went through an elimination tournament judged in the judge brief's own order (on-topic, punchline turns on the password/router/login → unexpected turn → economical → repeatable → precise wording, no funny/lol label). Full pool and per-round reasons: see `TOURNAMENT.md` in this repository (the reasoning is also summarised in the header comment of `main.ts`).
+- **The punchline is the password itself.** `incorrect` is both the secret and the only honest answer the router ever gives you when you forget it — the joke needs no setup beyond the password.
+- **An unexpected turn in one breath.** You expect a complaint about forgetting a password; instead the router turns out to be the one thing in the house that has never lied.
+- **Economical.** Eighty-three characters, a single sentence, no label telling you it is funny. It survives being read aloud to anyone who has ever typed a Wi-Fi password.
 
 ## Run
 
 ```sh
-node main.ts            # writes entry.txt to $MAKEFUN_OUTPUT_DIR (default /output)
+node main.ts
 ```
 
-Zero dependencies, zero network, deterministic — two runs produce byte-identical output.
+This writes the entry line to `entry.txt` under the output directory
+(`MAKEFUN_OUTPUT_DIR`, default `/output`), validates it is a single
+non-empty line of 1–140 characters, then reads the file back and
+verifies it matches the line exactly. Standard library only, no
+dependencies.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
